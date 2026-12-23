@@ -11,6 +11,12 @@
 
 项目采用 A6API 风格的专业信息密度、Right Code 风格的清晰层级，并保留自己的青绿色产品视觉。登录、注册、令牌、模型、日志、充值、用户和渠道数据均通过真实 `new-api` 接口获取，不使用前端假数据冒充后端。
 
+## 介面預覽
+
+![Flux API Console 的公開登入頁，顯示登入表單和語言選項](docs/assets/portfolio-preview.jpg)
+
+[Vercel 控制台](https://ai-transit-station.vercel.app) · [GitHub Pages 靜態前端](https://noah200910070082-dotcom.github.io/ai-transit-station/)
+
 ## 当前功能
 
 - 独立登录与开放注册页面，好友邀请码选填
